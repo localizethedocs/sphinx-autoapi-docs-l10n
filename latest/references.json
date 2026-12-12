@@ -13,22 +13,22 @@
     },
     "zh_CN" : 
     {
-      "branch" : "",
+      "branch" : "main",
       "commit" : 
       {
-        "date" : "",
-        "hash" : "",
-        "title" : ""
+        "date" : "2026-11-04 14:51:50 -0700",
+        "hash" : "917f7d0ebf65cfd9aecf3a338fc310cd1bce1822",
+        "title" : "Add a bug report issue form"
       }
     },
     "zh_TW" : 
     {
-      "branch" : "",
+      "branch" : "main",
       "commit" : 
       {
-        "date" : "",
-        "hash" : "",
-        "title" : ""
+        "date" : "2026-11-04 14:51:50 -0700",
+        "hash" : "917f7d0ebf65cfd9aecf3a338fc310cd1bce1822",
+        "title" : "Add a bug report issue form"
       }
     }
   },

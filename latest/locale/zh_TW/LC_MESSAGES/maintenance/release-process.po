@@ -1,0 +1,76 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Read the Docs
+# This file is distributed under the same license as the Sphinx AutoAPI package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sphinx AutoAPI 3.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 17:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../source/maintenance/release-process.rst:2
+msgid "Release Process"
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:4
+msgid ""
+"This page documents the steps to be taken to release a new version of Sphinx "
+"AutoAPI."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:7
+msgid "Pre-Checks"
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:9
+msgid "Check that the dependencies of the package are correct."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:10
+msgid "Clean the ``.tox`` directory and run the tests."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:11
+msgid "Commit and push any changes needed to make the tests pass."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:12
+#: ../../../source/maintenance/release-process.rst:20
+msgid "Check that the tests passed on github."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:15
+msgid "Preparation"
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:17
+msgid "Update the version numbers in ``src/autoapi/__init__.py``."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:18
+msgid "Run ``tox -e release_notes -- build``"
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:19
+msgid "Commit and push the changes."
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:23
+msgid "Release"
+msgstr ""
+
+#: ../../../source/maintenance/release-process.rst:25
+msgid ""
+"Create a new release in github that tags the commit and uses the built "
+"release notes as the description. The tag created by the release will "
+"trigger the github actions to build and upload the package to PyPI."
+msgstr ""
