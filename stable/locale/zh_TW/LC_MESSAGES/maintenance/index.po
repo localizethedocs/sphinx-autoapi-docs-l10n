@@ -19,4 +19,4 @@ msgstr ""
 
 #: ../../../source/maintenance/index.rst:3
 msgid "Contributor's Guides"
-msgstr ""
+msgstr "貢獻者指南"

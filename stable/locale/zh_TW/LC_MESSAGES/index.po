@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../source/index.rst:2
 msgid "Sphinx AutoAPI"
-msgstr ""
+msgstr "Sphinx AutoAPI"
 
 #: ../../../source/index.rst:4
 msgid ""
@@ -27,6 +27,8 @@ msgid ""
 "documentation without needing to load, run, or import the project being "
 "documented."
 msgstr ""
+"Sphinx AutoAPI 是一款 Sphinx 擴充套件，用於生成完整的 API 文件，無須載入、執"
+"行或匯入要撰寫文件的專案。"
 
 #: ../../../source/index.rst:7
 msgid ""
@@ -35,10 +37,13 @@ msgid ""
 "authoring and uses code imports, AutoAPI finds and generates documentation "
 "by parsing source code."
 msgstr ""
+"相較於傳統的 `Sphinx autodoc <https://www.sphinx-doc.org/en/master/usage/"
+"extensions/autodoc.html>`_ 需要手動撰寫部分內容，並透過匯入程式碼來生成文件，"
+"AutoAPI 會剖析來源碼，尋找並生成文件。"
 
 #: ../../../source/index.rst:15
 msgid "Beginner Guides"
-msgstr ""
+msgstr "初學者指南"
 
 #: ../../../source/index.rst:17
 msgid ""
@@ -48,7 +53,7 @@ msgstr ""
 
 #: ../../../source/index.rst:29
 msgid "User Guides"
-msgstr ""
+msgstr "使用者指南"
 
 #: ../../../source/index.rst:31
 msgid "The user guides are recipes for key tasks and common problems."
@@ -56,7 +61,7 @@ msgstr ""
 
 #: ../../../source/index.rst:42
 msgid "Reference Guide"
-msgstr ""
+msgstr "參考指南"
 
 #: ../../../source/index.rst:44
 msgid ""
@@ -66,7 +71,7 @@ msgstr ""
 
 #: ../../../source/index.rst:56
 msgid "Contributor Guides"
-msgstr ""
+msgstr "貢獻者指南"
 
 #: ../../../source/index.rst:58
 msgid ""
