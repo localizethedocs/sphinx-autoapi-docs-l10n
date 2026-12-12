@@ -1,0 +1,74 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Read the Docs
+# This file is distributed under the same license as the Sphinx AutoAPI package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sphinx AutoAPI 3.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 17:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../source/index.rst:2
+msgid "Sphinx AutoAPI"
+msgstr ""
+
+#: ../../../source/index.rst:4
+msgid ""
+"Sphinx AutoAPI is a Sphinx extension for generating complete API "
+"documentation without needing to load, run, or import the project being "
+"documented."
+msgstr ""
+
+#: ../../../source/index.rst:7
+msgid ""
+"In contrast to the traditional `Sphinx autodoc <https://www.sphinx-doc.org/"
+"en/master/usage/extensions/autodoc.html>`_, which requires some manual "
+"authoring and uses code imports, AutoAPI finds and generates documentation "
+"by parsing source code."
+msgstr ""
+
+#: ../../../source/index.rst:15
+msgid "Beginner Guides"
+msgstr ""
+
+#: ../../../source/index.rst:17
+msgid ""
+"New to AutoAPI? Check out the Tutorials. They are a hands-on introduction "
+"for beginners."
+msgstr ""
+
+#: ../../../source/index.rst:29
+msgid "User Guides"
+msgstr ""
+
+#: ../../../source/index.rst:31
+msgid "The user guides are recipes for key tasks and common problems."
+msgstr ""
+
+#: ../../../source/index.rst:42
+msgid "Reference Guide"
+msgstr ""
+
+#: ../../../source/index.rst:44
+msgid ""
+"The reference guide contains a detailed description of the configuration "
+"options, directives, and templates included in AutoAPI."
+msgstr ""
+
+#: ../../../source/index.rst:56
+msgid "Contributor Guides"
+msgstr ""
+
+#: ../../../source/index.rst:58
+msgid ""
+"Want to add to the codebase? The contributing guidelines will guide you "
+"through the process of improving AutoAPI."
+msgstr ""
