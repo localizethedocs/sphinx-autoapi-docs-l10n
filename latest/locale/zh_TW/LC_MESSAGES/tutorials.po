@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../source/tutorials.rst:2
 msgid "Tutorials"
-msgstr ""
+msgstr "教學課程"
 
 #: ../../../source/tutorials.rst:4
 msgid ""
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../source/tutorials.rst:16
 msgid "pip install sphinx-autoapi"
-msgstr ""
+msgstr "pip install sphinx-autoapi"
 
 #: ../../../source/tutorials.rst:36
 msgid ""
@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../../source/tutorials.rst:39
 msgid "extensions = ['autoapi.extension']"
-msgstr ""
+msgstr "extensions = ['autoapi.extension']"
 
 #: ../../../source/tutorials.rst:41
 msgid ""
@@ -81,6 +81,20 @@ msgid ""
 "│   └── _server.py\n"
 "└── README.md"
 msgstr ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── mypackage\n"
+"│   ├── _client.py\n"
+"│   ├── __init__.py\n"
+"│   └── _server.py\n"
+"└── README.md"
 
 #: ../../../source/tutorials.rst:67
 msgid ""
@@ -91,7 +105,7 @@ msgstr ""
 
 #: ../../../source/tutorials.rst:71
 msgid "autoapi_dirs = ['../mypackage']"
-msgstr ""
+msgstr "autoapi_dirs = ['../mypackage']"
 
 #: ../../../source/tutorials.rst:73
 msgid ""
@@ -118,6 +132,21 @@ msgid ""
 "        ├── __init__.py\n"
 "        └── _server.py"
 msgstr ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── README.md\n"
+"└── src\n"
+"    └── mypackage\n"
+"        ├── _client.py\n"
+"        ├── __init__.py\n"
+"        └── _server.py"
 
 #: ../../../source/tutorials.rst:95
 msgid "We can configure :confval:`autoapi_dirs` to be::"
@@ -125,7 +154,7 @@ msgstr ""
 
 #: ../../../source/tutorials.rst:97
 msgid "autoapi_dirs = ['../src']"
-msgstr ""
+msgstr "autoapi_dirs = ['../src']"
 
 #: ../../../source/tutorials.rst:99
 msgid ""
@@ -138,6 +167,8 @@ msgid ""
 "cd docs/\n"
 "sphinx-build -b html . _build"
 msgstr ""
+"cd docs/\n"
+"sphinx-build -b html . _build"
 
 #: ../../../source/tutorials.rst:107
 msgid ""

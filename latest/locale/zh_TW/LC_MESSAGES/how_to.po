@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:2
 msgid "How-to Guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../source/how_to.rst:4
 msgid ""

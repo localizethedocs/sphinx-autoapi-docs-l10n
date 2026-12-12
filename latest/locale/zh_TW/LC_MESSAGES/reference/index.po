@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../source/reference/index.rst:3
 msgid "Reference Guide"
-msgstr ""
+msgstr "參考指南"
 
 #: ../../../source/reference/index.rst:5
 msgid ""
