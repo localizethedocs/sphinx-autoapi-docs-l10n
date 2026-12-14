@@ -58,7 +58,7 @@ msgstr ""
 
 #: ../../../source/maintenance/release-process.rst:18
 msgid "Run ``tox -e release_notes -- build``"
-msgstr ""
+msgstr "執行 ``tox -e release_notes -- build``"
 
 #: ../../../source/maintenance/release-process.rst:19
 msgid "Commit and push the changes."

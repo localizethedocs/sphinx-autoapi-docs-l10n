@@ -30,7 +30,7 @@ msgstr ""
 
 #: ../../../source/reference/templates.rst:9
 msgid "Structure"
-msgstr ""
+msgstr "結構"
 
 #: ../../../source/reference/templates.rst:11
 msgid ""
@@ -41,7 +41,7 @@ msgstr ""
 
 #: ../../../source/reference/templates.rst:15
 msgid ":samp:`python/{type}.rst`"
-msgstr ""
+msgstr ":samp:`python/{type}.rst`"
 
 #: ../../../source/reference/templates.rst:17
 msgid "So for a Python Class, this would resolve to:"
@@ -49,7 +49,7 @@ msgstr ""
 
 #: ../../../source/reference/templates.rst:19
 msgid ":samp:`python/class.rst`"
-msgstr ""
+msgstr ":samp:`python/class.rst`"
 
 #: ../../../source/reference/templates.rst:21
 msgid ""
@@ -59,7 +59,7 @@ msgstr ""
 
 #: ../../../source/reference/templates.rst:23
 msgid ".. py:{type}:: {name}"
-msgstr ""
+msgstr ".. py:{type}:: {name}"
 
 #: ../../../source/reference/templates.rst:27
 msgid "Custom Filters, Tests, and Globals"
@@ -137,7 +137,7 @@ msgstr ""
 
 #: ../../../source/reference/templates.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../docstring of autoapi._objects.PythonObject:5
 msgid "JSON object representing this object"
@@ -149,7 +149,7 @@ msgstr ""
 
 #: ../../../docstring of autoapi._objects.PythonObject.children:1
 msgid "The members of this object."
-msgstr ""
+msgstr "此物件的成員。"
 
 #: ../../../docstring of autoapi._objects.PythonObject.children:3
 msgid "For example, the classes and functions defined in the parent module."
@@ -168,7 +168,7 @@ msgstr ""
 #: ../../../docstring of autoapi._objects.PythonClass.docstring:1
 #: autoapi._objects.PythonObject.docstring:1
 msgid "The docstring for this object."
-msgstr ""
+msgstr "此物件的文件字串。"
 
 #: ../../../docstring of autoapi._objects.PythonClass.docstring:3
 #: autoapi._objects.PythonObject.docstring:3
@@ -409,7 +409,7 @@ msgstr ""
 
 #: ../../../docstring of autoapi._objects.TopLevelPythonObject.classes:3
 msgid "list(PythonClass)"
-msgstr ""
+msgstr "list(PythonClass)"
 
 #: ../../../docstring of autoapi._objects.TopLevelPythonObject.functions:1
 msgid "All of the member functions."
@@ -417,7 +417,7 @@ msgstr ""
 
 #: ../../../docstring of autoapi._objects.TopLevelPythonObject.functions:3
 msgid "list(PythonFunction)"
-msgstr ""
+msgstr "list(PythonFunction)"
 
 #: ../../../docstring of autoapi._objects.TopLevelPythonObject.output_dir:1
 #: autoapi._objects.TopLevelPythonObject.output_filename:1
@@ -431,15 +431,15 @@ msgstr ""
 
 #: ../../../docstring of autoapi._objects.PythonModule:1
 msgid "The representation of a module."
-msgstr ""
+msgstr "模組的表示法。"
 
 #: ../../../docstring of autoapi._objects.PythonPackage:1
 msgid "The representation of a package."
-msgstr ""
+msgstr "軟體包的表示法。"
 
 #: ../../../docstring of autoapi._objects.PythonClass:1
 msgid "The representation of a class."
-msgstr ""
+msgstr "類別的表示法。"
 
 #: ../../../docstring of autoapi._objects.PythonClass.bases:1
 msgid "The fully qualified names of all base classes."

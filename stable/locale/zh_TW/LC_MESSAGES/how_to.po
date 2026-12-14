@@ -85,6 +85,19 @@ msgid ""
 "def func_b():\n"
 "    ..."
 msgstr ""
+"# mypackage/__init__.py\n"
+"from . import B\n"
+"\n"
+"__all__ = (\"A\", \"func_a\")\n"
+"\n"
+"class A:\n"
+"    ...\n"
+"\n"
+"def func_a():\n"
+"    ...\n"
+"\n"
+"def func_b():\n"
+"    ..."
 
 #: ../../../source/how_to.rst:56
 msgid "Configure :confval:`autoapi_options`"
@@ -119,6 +132,19 @@ msgid ""
 "    \"\"\"This private function won't be documented.\"\"\"\n"
 "    ..."
 msgstr ""
+"# package/__init__.py\n"
+"from ._submodule import public_function\n"
+"\n"
+"# package/_submodule.py\n"
+"\n"
+"def public_function():\n"
+"    \"\"\"This public function will be documented only in ``package``."
+"\"\"\"\n"
+"    ...\n"
+"\n"
+"def private_function()\n"
+"    \"\"\"This private function won't be documented.\"\"\"\n"
+"    ..."
 
 #: ../../../source/how_to.rst:79
 msgid ""
@@ -161,6 +187,14 @@ msgid ""
 "def setup(sphinx):\n"
 "    sphinx.connect(\"autoapi-skip-member\", skip_submodules)"
 msgstr ""
+"def skip_submodules(app, what, name, obj, skip, options):\n"
+"    if what == \"module\":\n"
+"        skip = True\n"
+"    return skip\n"
+"\n"
+"\n"
+"def setup(sphinx):\n"
+"    sphinx.connect(\"autoapi-skip-member\", skip_submodules)"
 
 #: ../../../source/how_to.rst:108
 msgid "Customise the API Documentation Templates"
@@ -200,7 +234,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:139
 msgid "autoapi_template_dir = '_autoapi_templates'"
-msgstr ""
+msgstr "autoapi_template_dir = '_autoapi_templates'"
 
 #: ../../../source/how_to.rst:143
 msgid ""
@@ -215,6 +249,10 @@ msgid ""
 "    ├── class.rst\n"
 "    └── module.rst"
 msgstr ""
+"_autoapi_templates\n"
+"└── python\n"
+"    ├── class.rst\n"
+"    └── module.rst"
 
 #: ../../../source/how_to.rst:157
 msgid "How to Customise the Index Page"
@@ -230,7 +268,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:166
 msgid "How to Remove the Index Page"
-msgstr ""
+msgstr "如何移除索引頁面"
 
 #: ../../../source/how_to.rst:168
 msgid ""
@@ -240,7 +278,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:171
 msgid "autoapi_add_toctree_entry = False"
-msgstr ""
+msgstr "autoapi_add_toctree_entry = False"
 
 #: ../../../source/how_to.rst:173
 msgid ""
@@ -255,6 +293,9 @@ msgid ""
 "\n"
 "    autoapi/example/index"
 msgstr ""
+".. toctree::\n"
+"\n"
+"    autoapi/example/index"
 
 #: ../../../source/how_to.rst:181
 msgid ""
@@ -278,7 +319,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:194
 msgid "autoapi_root = 'technical/api'"
-msgstr ""
+msgstr "autoapi_root = 'technical/api'"
 
 #: ../../../source/how_to.rst:200
 msgid "How to Transition to Autodoc-Style Documentation"
@@ -293,7 +334,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:206
 msgid "autoapi_generate_api_docs = False"
-msgstr ""
+msgstr "autoapi_generate_api_docs = False"
 
 #: ../../../source/how_to.rst:210
 msgid "How to Transition to Manual Documentation"
@@ -308,7 +349,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:216
 msgid "autoapi_keep_files = True"
-msgstr ""
+msgstr "autoapi_keep_files = True"
 
 #: ../../../source/how_to.rst:218
 msgid ""
@@ -347,6 +388,14 @@ msgid ""
 "    :returns: Something.\n"
 "    \"\"\""
 msgstr ""
+"def _func(a: int, b: Optional[str]) -> bool\n"
+"    \"\"\"My function.\n"
+"\n"
+"    :param a: The first arg.\n"
+"    :param b: The second arg.\n"
+"\n"
+"    :returns: Something.\n"
+"    \"\"\""
 
 #: ../../../source/how_to.rst:246
 msgid "would be rendered as:"
@@ -354,15 +403,15 @@ msgstr ""
 
 #: ../../../source/how_to.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../source/how_to.rst:251
 msgid "The first arg."
-msgstr ""
+msgstr "The first arg."
 
 #: ../../../source/how_to.rst:252
 msgid "The second arg."
-msgstr ""
+msgstr "The second arg."
 
 #: ../../../source/how_to.rst:0
 msgid "Returns"
@@ -370,7 +419,7 @@ msgstr ""
 
 #: ../../../source/how_to.rst:255
 msgid "Something."
-msgstr ""
+msgstr "Something."
 
 #: ../../../source/how_to.rst:0
 msgid "Return type"
@@ -389,6 +438,8 @@ msgid ""
 "extensions = ['sphinx.ext.autodoc', 'autoapi.extension']\n"
 "autodoc_typehints = 'description'"
 msgstr ""
+"extensions = ['sphinx.ext.autodoc', 'autoapi.extension']\n"
+"autodoc_typehints = 'description'"
 
 #: ../../../source/how_to.rst:268
 msgid ""
