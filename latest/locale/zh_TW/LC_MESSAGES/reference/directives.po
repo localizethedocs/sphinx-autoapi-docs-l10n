@@ -47,7 +47,7 @@ msgstr ""
 
 #: ../../../source/reference/directives.rst:22
 msgid "extensions = ['sphinx.ext.autodoc', 'autoapi.extension']"
-msgstr ""
+msgstr "extensions = ['sphinx.ext.autodoc', 'autoapi.extension']"
 
 #: ../../../source/reference/directives.rst:27
 msgid ""
@@ -89,7 +89,7 @@ msgstr ""
 #: ../../../source/reference/directives.rst:60
 #: ../../../source/reference/directives.rst:81
 msgid "For example:"
-msgstr ""
+msgstr "例如："
 
 #: ../../../source/reference/directives.rst:62
 msgid ""

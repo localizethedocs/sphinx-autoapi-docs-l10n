@@ -259,15 +259,15 @@ msgstr ""
 
 #: ../../../source/reference/config.rst:156
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../source/reference/config.rst:158
 msgid "Functions"
-msgstr ""
+msgstr "函數"
 
 #: ../../../source/reference/config.rst:160
 msgid "Methods"
-msgstr ""
+msgstr "方法"
 
 #: ../../../source/reference/config.rst:167
 msgid ""
@@ -351,7 +351,7 @@ msgstr ""
 
 #: ../../../source/reference/config.rst:226
 msgid "Example conf.py"
-msgstr ""
+msgstr "範例 conf.py"
 
 #: ../../../source/reference/config.rst:226
 msgid ""
@@ -363,14 +363,21 @@ msgid ""
 "def setup(sphinx):\n"
 "   sphinx.connect(\"autoapi-skip-member\", skip_util_classes)"
 msgstr ""
+"def skip_util_classes(app, what, name, obj, skip, options):\n"
+"    if what == \"class\" and \"util\" in name:\n"
+"       skip = True\n"
+"    return skip\n"
+"\n"
+"def setup(sphinx):\n"
+"   sphinx.connect(\"autoapi-skip-member\", skip_util_classes)"
 
 #: ../../../source/reference/config.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../source/reference/config.rst:237
 msgid "The Sphinx application object."
-msgstr ""
+msgstr "Sphinx 應用物件。"
 
 #: ../../../source/reference/config.rst:238
 msgid ""
@@ -399,7 +406,7 @@ msgstr ""
 
 #: ../../../source/reference/config.rst:254
 msgid "Advanced Options"
-msgstr ""
+msgstr "進階選項"
 
 #: ../../../source/reference/config.rst:260
 msgid ""
@@ -435,7 +442,7 @@ msgstr ""
 
 #: ../../../source/reference/config.rst:280
 msgid "suppress_warnings = [\"autoapi\"]"
-msgstr ""
+msgstr "suppress_warnings = [\"autoapi\"]"
 
 #: ../../../source/reference/config.rst:284
 msgid ""
@@ -488,3 +495,5 @@ msgid ""
 "suppress_warnings = [\"autoapi.python_import_resolution\", "
 "\"autoapi.not_readable\"]"
 msgstr ""
+"suppress_warnings = [\"autoapi.python_import_resolution\", "
+"\"autoapi.not_readable\"]"
