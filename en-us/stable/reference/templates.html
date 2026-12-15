@@ -1,0 +1,1042 @@
+<!doctype html>
+<html class="no-js" lang="en-US" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Contributor’s Guides" href="../maintenance/index.html"><link rel="prev" title="Directives" href="directives.html">
+        <link rel="canonical" href="https://projects.localizethedocs.org/sphinx-autoapi-docs-l10n/reference/templates.html">
+
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
+        <title>Templates - Sphinx AutoAPI 3.9.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/overrides.css?v=9435d2f3" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript" src="../ltd-provenance.js"></script>
+<script type="text/javascript" src="../ltd-current.js"></script>
+<script type="text/javascript" src="../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Sphinx AutoAPI 3.9.0 documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Sphinx AutoAPI 3.9.0 documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../tutorials.html">Tutorials</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to.html">How-to Guides</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Reference Guide</a><input aria-label="Toggle navigation of Reference Guide" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="config.html">Configuration Options</a></li>
+<li class="toctree-l2"><a class="reference internal" href="directives.html">Directives</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Templates</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../maintenance/index.html">Contributor’s Guides</a><input aria-label="Toggle navigation of Contributor’s Guides" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../maintenance/design.html">Design Reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintenance/release-process.html">Release Process</a></li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/reference/templates.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="templates">
+<h1>Templates<a class="headerlink" href="#templates" title="Link to this heading">¶</a></h1>
+<p>A lot of the power from AutoAPI comes from templates.
+We are basically building a mapping from code to docs,
+and templates let you highly customise the display of said docs.</p>
+<section id="structure">
+<h2>Structure<a class="headerlink" href="#structure" title="Link to this heading">¶</a></h2>
+<p>Every type of data structure has its own template.
+It uses the form <code class="samp docutils literal notranslate"><span class="pre">python/</span><em><span class="pre">type</span></em><span class="pre">.rst</span></code> to find the template to render.
+The full search path is:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><code class="samp docutils literal notranslate"><span class="pre">python/</span><em><span class="pre">type</span></em><span class="pre">.rst</span></code></p></li>
+</ul>
+</div></blockquote>
+<p>So for a Python Class, this would resolve to:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><code class="samp docutils literal notranslate"><span class="pre">python/class.rst</span></code></p></li>
+</ul>
+</div></blockquote>
+<p>We provide <code class="samp docutils literal notranslate"><span class="pre">base/base.rst</span></code> as an incredibly basic output of every object:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">..</span> <span class="n">py</span><span class="p">:{</span><span class="nb">type</span><span class="p">}::</span> <span class="p">{</span><span class="n">name</span><span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="custom-filters-tests-and-globals">
+<h2>Custom Filters, Tests, and Globals<a class="headerlink" href="#custom-filters-tests-and-globals" title="Link to this heading">¶</a></h2>
+<p>The <a class="reference internal" href="config.html#confval-autoapi_prepare_jinja_env"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_prepare_jinja_env</span></code></a> configuration option allows you
+to pass a callback that can edit the <a class="reference external" href="https://jinja.palletsprojects.com/en/stable/api/#jinja2.Environment" title="(in Jinja v3.1.x)"><code class="xref py py-class docutils literal notranslate"><span class="pre">jinja2.Environment</span></code></a> object
+before rendering begins.
+This callback, among other things, can be used to add custom filters,
+tests, and/or globals to the Jinja environment. For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">autoapi_prepare_jinja_env</span><span class="p">(</span><span class="n">jinja_env</span><span class="p">):</span>
+        <span class="n">jinja_env</span><span class="o">.</span><span class="n">filters</span><span class="p">[</span><span class="s2">"my_custom_filter"</span><span class="p">]</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">value</span><span class="p">:</span> <span class="n">value</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="context">
+<h2>Context<a class="headerlink" href="#context" title="Link to this heading">¶</a></h2>
+<p>Every template is given a set context that can be accessed in the templates.
+This contains:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">autoapi_options</span></code>: The value of the <a class="reference internal" href="config.html#confval-autoapi_options"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_options</span></code></a>
+configuration option.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">include_summaries</span></code>: The value of the <code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_include_summaries</span></code>
+configuration option.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">obj</span></code>: A Python object derived from <code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">own_page_types</span></code>: A set of strings that contains the object types that
+render on their own page.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sphinx_version</span></code>: The contents of <code class="xref py py-attr docutils literal notranslate"><span class="pre">sphinx.version_info</span></code>.</p></li>
+</ul>
+<p>The object in <code class="docutils literal notranslate"><span class="pre">obj</span></code> has a number of standard attributes
+that you can reliably access.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>These classes should not be constructed manually.
+They can be reliably accessed through templates
+and <a class="reference internal" href="config.html#event-autoapi-skip-member"><code class="xref std std-event docutils literal notranslate"><span class="pre">autoapi-skip-member</span></code></a> only.</p>
+</div>
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonObject</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">obj</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">jinja_env</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">app</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url_root</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">class_content</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'class'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonObject" title="Link to this definition">¶</a></dt>
+<dd><p>A class representing an entity from the parsed source code.</p>
+<p>This class turns the dictionaries output by the parser into an object.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>obj</strong> – JSON object representing this object</p></li>
+<li><p><strong>jinja_env</strong> – A template environment for rendering this object</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.app">
+<span class="sig-name descname"><span class="pre">app</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.app" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.children">
+<span class="sig-name descname"><span class="pre">children</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><span class="pre">PythonObject</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">[]</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.children" title="Link to this definition">¶</a></dt>
+<dd><p>The members of this object.</p>
+<p>For example, the classes and functions defined in the parent module.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.display">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">display</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.display" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object should be displayed in documentation.</p>
+<p>This attribute depends on the configuration options given in
+<a class="reference internal" href="config.html#confval-autoapi_options"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_options</span></code></a> and the result of <a class="reference internal" href="config.html#event-autoapi-skip-member"><code class="xref std std-event docutils literal notranslate"><span class="pre">autoapi-skip-member</span></code></a>.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.docstring">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">docstring</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.docstring" title="Link to this definition">¶</a></dt>
+<dd><p>The docstring for this object.</p>
+<p>If a docstring did not exist on the object,
+this will be the empty string.</p>
+<p>For classes, this will also depend on the
+<a class="reference internal" href="config.html#confval-autoapi_python_class_content"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_python_class_content</span></code></a> option.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.get_context_data">
+<span class="sig-name descname"><span class="pre">get_context_data</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonObject.get_context_data" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.id">
+<span class="sig-name descname"><span class="pre">id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.id" title="Link to this definition">¶</a></dt>
+<dd><p>A globally unique identifier for this object.</p>
+<p>This is the same as the fully qualified name of the object.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.imported">
+<span class="sig-name descname"><span class="pre">imported</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.imported" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object was imported from another module.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.include_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">include_path</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.include_path" title="Link to this definition">¶</a></dt>
+<dd><p>Return ‘absolute’ path without regarding OS path separator</p>
+<p>This is used in <code class="docutils literal notranslate"><span class="pre">toctree</span></code> directives, as Sphinx always expects Unix
+path separators</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.inherited">
+<span class="sig-name descname"><span class="pre">inherited</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.inherited" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this was inherited from an ancestor of the parent class.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.is_private_member">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_private_member</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.is_private_member" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object is private (True) or not (False).</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.is_special_member">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_special_member</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.is_special_member" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object is a special member (True) or not (False).</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.is_top_level_object">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_top_level_object</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.is_top_level_object" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object is at the very top level (True) or not (False).</p>
+<p>This will be False for subpackages and submodules.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.is_undoc_member">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_undoc_member</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.is_undoc_member" title="Link to this definition">¶</a></dt>
+<dd><p>Whether this object has a docstring (False) or not (True).</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.jinja_env">
+<span class="sig-name descname"><span class="pre">jinja_env</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.jinja_env" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.name" title="Link to this definition">¶</a></dt>
+<dd><p>The name of the object, as named in the parsed source code.</p>
+<p>This name will have no periods in it.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.obj">
+<span class="sig-name descname"><span class="pre">obj</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.obj" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.options">
+<span class="sig-name descname"><span class="pre">options</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.options" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.output_dir">
+<span class="sig-name descname"><span class="pre">output_dir</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">root</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonObject.output_dir" title="Link to this definition">¶</a></dt>
+<dd><p>The directory to render this object.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.output_filename">
+<span class="sig-name descname"><span class="pre">output_filename</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></span><a class="headerlink" href="#autoapi._objects.PythonObject.output_filename" title="Link to this definition">¶</a></dt>
+<dd><p>The name of the file to render into, without a file suffix.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.qual_name">
+<span class="sig-name descname"><span class="pre">qual_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.qual_name" title="Link to this definition">¶</a></dt>
+<dd><p>The qualified name for this object.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.render">
+<span class="sig-name descname"><span class="pre">render</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonObject.render" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.rendered">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">rendered</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.rendered" title="Link to this definition">¶</a></dt>
+<dd><p>Shortcut to render an object in templates.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.short_name">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">short_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.short_name" title="Link to this definition">¶</a></dt>
+<dd><p>Shorten name property</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.summary">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">summary</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.summary" title="Link to this definition">¶</a></dt>
+<dd><p>The summary line of the docstring.</p>
+<p>The summary line is the first non-empty line, as-per <span class="target" id="index-0"></span><a class="pep reference external" href="https://peps.python.org/pep-0257/"><strong>PEP 257</strong></a>.
+This will be the empty string if the object does not have a docstring.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonObject.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonObject.url_root">
+<span class="sig-name descname"><span class="pre">url_root</span></span><a class="headerlink" href="#autoapi._objects.PythonObject.url_root" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonFunction</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonFunction" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code></a></p>
+<p>The representation of a function.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.args">
+<span class="sig-name descname"><span class="pre">args</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.args" title="Link to this definition">¶</a></dt>
+<dd><p>The arguments to this object, formatted as a string.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">30</span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.overloads">
+<span class="sig-name descname"><span class="pre">overloads</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.overloads" title="Link to this definition">¶</a></dt>
+<dd><p>The overloaded signatures of this function.</p>
+<p>Each tuple is a tuple of <code class="docutils literal notranslate"><span class="pre">(args,</span> <span class="pre">return_annotation)</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.properties">
+<span class="sig-name descname"><span class="pre">properties</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.properties" title="Link to this definition">¶</a></dt>
+<dd><p>The properties that describe what type of function this is.</p>
+<p>Can be only be: async.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.return_annotation">
+<span class="sig-name descname"><span class="pre">return_annotation</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#autoapi._objects.PythonFunction.return_annotation" title="Link to this definition">¶</a></dt>
+<dd><p>The type annotation for the return type of this function.</p>
+<p>This will be <code class="docutils literal notranslate"><span class="pre">None</span></code> if an annotation
+or annotation comment was not given.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'function'</span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonFunction.type_params">
+<span class="sig-name descname"><span class="pre">type_params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#autoapi._objects.PythonFunction.type_params" title="Link to this definition">¶</a></dt>
+<dd><p>The <span class="target" id="index-1"></span><a class="pep reference external" href="https://peps.python.org/pep-0695/"><strong>PEP 695</strong></a> type parameters of this object, formatted as a string.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonMethod">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonMethod</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonMethod" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonFunction" title="autoapi._objects.PythonFunction"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonFunction</span></code></a></p>
+<p>The representation of a method.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonMethod.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">50</span></span><a class="headerlink" href="#autoapi._objects.PythonMethod.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonMethod.properties">
+<span class="sig-name descname"><span class="pre">properties</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonMethod.properties" title="Link to this definition">¶</a></dt>
+<dd><p>The properties that describe what type of method this is.</p>
+<p>Can be any of: abstractmethod, async, classmethod, property, staticmethod.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonMethod.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'method'</span></span><a class="headerlink" href="#autoapi._objects.PythonMethod.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonProperty">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonProperty</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonProperty" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code></a></p>
+<p>The representation of a property on a class.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonProperty.annotation">
+<span class="sig-name descname"><span class="pre">annotation</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#autoapi._objects.PythonProperty.annotation" title="Link to this definition">¶</a></dt>
+<dd><p>The type annotation of this property.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonProperty.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">60</span></span><a class="headerlink" href="#autoapi._objects.PythonProperty.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonProperty.properties">
+<span class="sig-name descname"><span class="pre">properties</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonProperty.properties" title="Link to this definition">¶</a></dt>
+<dd><p>The properties that describe what type of property this is.</p>
+<p>Can be any of: abstractmethod, classmethod.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonProperty.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'property'</span></span><a class="headerlink" href="#autoapi._objects.PythonProperty.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonData</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonData" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code></a></p>
+<p>Global, module level data.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData.annotation">
+<span class="sig-name descname"><span class="pre">annotation</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#autoapi._objects.PythonData.annotation" title="Link to this definition">¶</a></dt>
+<dd><p>The type annotation of this attribute.</p>
+<p>This will be <code class="docutils literal notranslate"><span class="pre">None</span></code> if an annotation
+or annotation comment was not given.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData.is_type_alias">
+<span class="sig-name descname"><span class="pre">is_type_alias</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonData.is_type_alias" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">40</span></span><a class="headerlink" href="#autoapi._objects.PythonData.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'data'</span></span><a class="headerlink" href="#autoapi._objects.PythonData.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonData.value">
+<span class="sig-name descname"><span class="pre">value</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#autoapi._objects.PythonData.value" title="Link to this definition">¶</a></dt>
+<dd><p>The value of this attribute.</p>
+<p>This will be <code class="docutils literal notranslate"><span class="pre">None</span></code> if the value is not constant.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonAttribute">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonAttribute</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonAttribute" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonData" title="autoapi._objects.PythonData"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonData</span></code></a></p>
+<p>An object/class level attribute.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonAttribute.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">60</span></span><a class="headerlink" href="#autoapi._objects.PythonAttribute.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonAttribute.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'attribute'</span></span><a class="headerlink" href="#autoapi._objects.PythonAttribute.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">TopLevelPythonObject</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code></a></p>
+<p>A common base class for modules and packages.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.all">
+<span class="sig-name descname"><span class="pre">all</span></span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.all" title="Link to this definition">¶</a></dt>
+<dd><p>The contents of <code class="docutils literal notranslate"><span class="pre">__all__</span></code> if assigned to.</p>
+<p>Only constants are included.
+This will be <code class="docutils literal notranslate"><span class="pre">None</span></code> if no <code class="docutils literal notranslate"><span class="pre">__all__</span></code> was set.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)">list</a>(<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)">str</a>) or None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.classes">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">classes</span></span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.classes" title="Link to this definition">¶</a></dt>
+<dd><p>All of the member classes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)">list</a>(<a class="reference internal" href="#autoapi._objects.PythonClass" title="autoapi._objects.PythonClass">PythonClass</a>)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.functions">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">functions</span></span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.functions" title="Link to this definition">¶</a></dt>
+<dd><p>All of the member functions.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)">list</a>(<a class="reference internal" href="#autoapi._objects.PythonFunction" title="autoapi._objects.PythonFunction">PythonFunction</a>)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.output_dir">
+<span class="sig-name descname"><span class="pre">output_dir</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">root</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.output_dir" title="Link to this definition">¶</a></dt>
+<dd><p>The path to the file to render into, without a file suffix.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.output_filename">
+<span class="sig-name descname"><span class="pre">output_filename</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.output_filename" title="Link to this definition">¶</a></dt>
+<dd><p>The path to the file to render into, without a file suffix.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.submodules">
+<span class="sig-name descname"><span class="pre">submodules</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">[]</span></span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.submodules" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.TopLevelPythonObject.subpackages">
+<span class="sig-name descname"><span class="pre">subpackages</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">[]</span></span><a class="headerlink" href="#autoapi._objects.TopLevelPythonObject.subpackages" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonModule">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonModule</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonModule" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.TopLevelPythonObject" title="autoapi._objects.TopLevelPythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">TopLevelPythonObject</span></code></a></p>
+<p>The representation of a module.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonModule.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'module'</span></span><a class="headerlink" href="#autoapi._objects.PythonModule.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonPackage">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonPackage</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonPackage" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.TopLevelPythonObject" title="autoapi._objects.TopLevelPythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">TopLevelPythonObject</span></code></a></p>
+<p>The representation of a package.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonPackage.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'package'</span></span><a class="headerlink" href="#autoapi._objects.PythonPackage.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonClass</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonClass" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonObject" title="autoapi._objects.PythonObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonObject</span></code></a></p>
+<p>The representation of a class.</p>
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.args">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">args</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonClass.args" title="Link to this definition">¶</a></dt>
+<dd><p>The arguments to this object, formatted as a string.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.attributes">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">attributes</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.attributes" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.bases">
+<span class="sig-name descname"><span class="pre">bases</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonClass.bases" title="Link to this definition">¶</a></dt>
+<dd><p>The fully qualified names of all base classes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.classes">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">classes</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.classes" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.constructor">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">constructor</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.constructor" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.constructor_docstring">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">constructor_docstring</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonClass.constructor_docstring" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.docstring">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">docstring</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><a class="headerlink" href="#autoapi._objects.PythonClass.docstring" title="Link to this definition">¶</a></dt>
+<dd><p>The docstring for this object.</p>
+<p>If a docstring did not exist on the object,
+this will be the empty string.</p>
+<p>For classes, this will also depend on the
+<a class="reference internal" href="config.html#confval-autoapi_python_class_content"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_python_class_content</span></code></a> option.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">20</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.methods">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">methods</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.methods" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.overloads">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">overloads</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#autoapi._objects.PythonClass.overloads" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.properties">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">properties</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.properties" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'class'</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonClass.type_params">
+<span class="sig-name descname"><span class="pre">type_params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#autoapi._objects.PythonClass.type_params" title="Link to this definition">¶</a></dt>
+<dd><p>The <span class="target" id="index-2"></span><a class="pep reference external" href="https://peps.python.org/pep-0695/"><strong>PEP 695</strong></a> type parameters of this class, formatted as a string.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="autoapi._objects.PythonException">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">autoapi._objects.</span></span><span class="sig-name descname"><span class="pre">PythonException</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#autoapi._objects.PythonException" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#autoapi._objects.PythonClass" title="autoapi._objects.PythonClass"><code class="xref py py-class docutils literal notranslate"><span class="pre">PythonClass</span></code></a></p>
+<p>The representation of an exception class.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonException.member_order">
+<span class="sig-name descname"><span class="pre">member_order</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">10</span></span><a class="headerlink" href="#autoapi._objects.PythonException.member_order" title="Link to this definition">¶</a></dt>
+<dd><p>The ordering of objects when doing “groupwise” sorting.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="autoapi._objects.PythonException.type">
+<span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'exception'</span></span><a class="headerlink" href="#autoapi._objects.PythonException.type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../maintenance/index.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Contributor’s Guides</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="directives.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Directives</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2023, Read the Docs
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            <div class="icons">
+              <a class="muted-link " href="https://github.com/readthedocs/sphinx-autoapi" aria-label="GitHub">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+                </svg>
+            </a>
+              
+            </div>
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Templates</a><ul>
+<li><a class="reference internal" href="#structure">Structure</a></li>
+<li><a class="reference internal" href="#custom-filters-tests-and-globals">Custom Filters, Tests, and Globals</a></li>
+<li><a class="reference internal" href="#context">Context</a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject"><code class="docutils literal notranslate"><span class="pre">PythonObject</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.app"><code class="docutils literal notranslate"><span class="pre">PythonObject.app</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.children"><code class="docutils literal notranslate"><span class="pre">PythonObject.children</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.display"><code class="docutils literal notranslate"><span class="pre">PythonObject.display</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.docstring"><code class="docutils literal notranslate"><span class="pre">PythonObject.docstring</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.get_context_data"><code class="docutils literal notranslate"><span class="pre">PythonObject.get_context_data()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.id"><code class="docutils literal notranslate"><span class="pre">PythonObject.id</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.imported"><code class="docutils literal notranslate"><span class="pre">PythonObject.imported</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.include_path"><code class="docutils literal notranslate"><span class="pre">PythonObject.include_path</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.inherited"><code class="docutils literal notranslate"><span class="pre">PythonObject.inherited</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.is_private_member"><code class="docutils literal notranslate"><span class="pre">PythonObject.is_private_member</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.is_special_member"><code class="docutils literal notranslate"><span class="pre">PythonObject.is_special_member</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.is_top_level_object"><code class="docutils literal notranslate"><span class="pre">PythonObject.is_top_level_object</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.is_undoc_member"><code class="docutils literal notranslate"><span class="pre">PythonObject.is_undoc_member</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.jinja_env"><code class="docutils literal notranslate"><span class="pre">PythonObject.jinja_env</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.member_order"><code class="docutils literal notranslate"><span class="pre">PythonObject.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.name"><code class="docutils literal notranslate"><span class="pre">PythonObject.name</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.obj"><code class="docutils literal notranslate"><span class="pre">PythonObject.obj</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.options"><code class="docutils literal notranslate"><span class="pre">PythonObject.options</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.output_dir"><code class="docutils literal notranslate"><span class="pre">PythonObject.output_dir()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.output_filename"><code class="docutils literal notranslate"><span class="pre">PythonObject.output_filename()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.qual_name"><code class="docutils literal notranslate"><span class="pre">PythonObject.qual_name</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.render"><code class="docutils literal notranslate"><span class="pre">PythonObject.render()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.rendered"><code class="docutils literal notranslate"><span class="pre">PythonObject.rendered</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.short_name"><code class="docutils literal notranslate"><span class="pre">PythonObject.short_name</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.summary"><code class="docutils literal notranslate"><span class="pre">PythonObject.summary</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.type"><code class="docutils literal notranslate"><span class="pre">PythonObject.type</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonObject.url_root"><code class="docutils literal notranslate"><span class="pre">PythonObject.url_root</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction"><code class="docutils literal notranslate"><span class="pre">PythonFunction</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.args"><code class="docutils literal notranslate"><span class="pre">PythonFunction.args</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.member_order"><code class="docutils literal notranslate"><span class="pre">PythonFunction.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.overloads"><code class="docutils literal notranslate"><span class="pre">PythonFunction.overloads</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.properties"><code class="docutils literal notranslate"><span class="pre">PythonFunction.properties</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.return_annotation"><code class="docutils literal notranslate"><span class="pre">PythonFunction.return_annotation</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.type"><code class="docutils literal notranslate"><span class="pre">PythonFunction.type</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonFunction.type_params"><code class="docutils literal notranslate"><span class="pre">PythonFunction.type_params</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonMethod"><code class="docutils literal notranslate"><span class="pre">PythonMethod</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonMethod.member_order"><code class="docutils literal notranslate"><span class="pre">PythonMethod.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonMethod.properties"><code class="docutils literal notranslate"><span class="pre">PythonMethod.properties</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonMethod.type"><code class="docutils literal notranslate"><span class="pre">PythonMethod.type</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonProperty"><code class="docutils literal notranslate"><span class="pre">PythonProperty</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonProperty.annotation"><code class="docutils literal notranslate"><span class="pre">PythonProperty.annotation</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonProperty.member_order"><code class="docutils literal notranslate"><span class="pre">PythonProperty.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonProperty.properties"><code class="docutils literal notranslate"><span class="pre">PythonProperty.properties</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonProperty.type"><code class="docutils literal notranslate"><span class="pre">PythonProperty.type</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonData"><code class="docutils literal notranslate"><span class="pre">PythonData</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonData.annotation"><code class="docutils literal notranslate"><span class="pre">PythonData.annotation</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonData.is_type_alias"><code class="docutils literal notranslate"><span class="pre">PythonData.is_type_alias()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonData.member_order"><code class="docutils literal notranslate"><span class="pre">PythonData.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonData.type"><code class="docutils literal notranslate"><span class="pre">PythonData.type</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonData.value"><code class="docutils literal notranslate"><span class="pre">PythonData.value</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonAttribute"><code class="docutils literal notranslate"><span class="pre">PythonAttribute</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonAttribute.member_order"><code class="docutils literal notranslate"><span class="pre">PythonAttribute.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonAttribute.type"><code class="docutils literal notranslate"><span class="pre">PythonAttribute.type</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.all"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.all</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.classes"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.classes</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.functions"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.functions</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.output_dir"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.output_dir()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.output_filename"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.output_filename()</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.submodules"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.submodules</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.TopLevelPythonObject.subpackages"><code class="docutils literal notranslate"><span class="pre">TopLevelPythonObject.subpackages</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonModule"><code class="docutils literal notranslate"><span class="pre">PythonModule</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonModule.type"><code class="docutils literal notranslate"><span class="pre">PythonModule.type</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonPackage"><code class="docutils literal notranslate"><span class="pre">PythonPackage</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonPackage.type"><code class="docutils literal notranslate"><span class="pre">PythonPackage.type</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass"><code class="docutils literal notranslate"><span class="pre">PythonClass</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.args"><code class="docutils literal notranslate"><span class="pre">PythonClass.args</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.attributes"><code class="docutils literal notranslate"><span class="pre">PythonClass.attributes</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.bases"><code class="docutils literal notranslate"><span class="pre">PythonClass.bases</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.classes"><code class="docutils literal notranslate"><span class="pre">PythonClass.classes</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.constructor"><code class="docutils literal notranslate"><span class="pre">PythonClass.constructor</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.constructor_docstring"><code class="docutils literal notranslate"><span class="pre">PythonClass.constructor_docstring</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.docstring"><code class="docutils literal notranslate"><span class="pre">PythonClass.docstring</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.member_order"><code class="docutils literal notranslate"><span class="pre">PythonClass.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.methods"><code class="docutils literal notranslate"><span class="pre">PythonClass.methods</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.overloads"><code class="docutils literal notranslate"><span class="pre">PythonClass.overloads</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.properties"><code class="docutils literal notranslate"><span class="pre">PythonClass.properties</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.type"><code class="docutils literal notranslate"><span class="pre">PythonClass.type</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonClass.type_params"><code class="docutils literal notranslate"><span class="pre">PythonClass.type_params</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#autoapi._objects.PythonException"><code class="docutils literal notranslate"><span class="pre">PythonException</span></code></a><ul>
+<li><a class="reference internal" href="#autoapi._objects.PythonException.member_order"><code class="docutils literal notranslate"><span class="pre">PythonException.member_order</span></code></a></li>
+<li><a class="reference internal" href="#autoapi._objects.PythonException.type"><code class="docutils literal notranslate"><span class="pre">PythonException.type</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=c2b6b798"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>
