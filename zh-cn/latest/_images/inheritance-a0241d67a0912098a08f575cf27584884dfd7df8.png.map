@@ -1,0 +1,6 @@
+<map id="inheritance7d854a9910" name="inheritance7d854a9910">
+<area shape="rect" id="node1" href="templates.html#autoapi._objects.PythonModule" target="_top" title="The representation of a module." alt="" coords="378,5,492,33"/>
+<area shape="rect" id="node2" href="templates.html#autoapi._objects.TopLevelPythonObject" target="_top" title="A common base class for modules and packages." alt="" coords="162,32,327,60"/>
+<area shape="rect" id="node4" href="templates.html#autoapi._objects.PythonPackage" target="_top" title="The representation of a package." alt="" coords="375,57,494,85"/>
+<area shape="rect" id="node3" href="templates.html#autoapi._objects.PythonObject" target="_top" title="A class representing an entity from the parsed source code." alt="" coords="5,32,114,60"/>
+</map>
