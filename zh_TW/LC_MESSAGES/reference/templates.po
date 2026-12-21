@@ -1,0 +1,458 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Read the Docs
+# This file is distributed under the same license as the Sphinx AutoAPI package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sphinx AutoAPI 3.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 17:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../source/reference/templates.rst:2
+msgid "Templates"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:4
+msgid ""
+"A lot of the power from AutoAPI comes from templates. We are basically "
+"building a mapping from code to docs, and templates let you highly customise "
+"the display of said docs."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:9
+msgid "Structure"
+msgstr "結構"
+
+#: ../../../source/reference/templates.rst:11
+msgid ""
+"Every type of data structure has its own template. It uses the "
+"form :samp:`python/{type}.rst` to find the template to render. The full "
+"search path is:"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:15
+msgid ":samp:`python/{type}.rst`"
+msgstr ":samp:`python/{type}.rst`"
+
+#: ../../../source/reference/templates.rst:17
+msgid "So for a Python Class, this would resolve to:"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:19
+msgid ":samp:`python/class.rst`"
+msgstr ":samp:`python/class.rst`"
+
+#: ../../../source/reference/templates.rst:21
+msgid ""
+"We provide :samp:`base/base.rst` as an incredibly basic output of every "
+"object::"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:23
+msgid ".. py:{type}:: {name}"
+msgstr ".. py:{type}:: {name}"
+
+#: ../../../source/reference/templates.rst:27
+msgid "Custom Filters, Tests, and Globals"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:29
+msgid ""
+"The :confval:`autoapi_prepare_jinja_env` configuration option allows you to "
+"pass a callback that can edit the :class:`jinja2.Environment` object before "
+"rendering begins. This callback, among other things, can be used to add "
+"custom filters, tests, and/or globals to the Jinja environment. For example:"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:35
+msgid ""
+"def autoapi_prepare_jinja_env(jinja_env):\n"
+"        jinja_env.filters[\"my_custom_filter\"] = lambda value: value.upper()"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:42
+msgid "Context"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:44
+msgid ""
+"Every template is given a set context that can be accessed in the templates. "
+"This contains:"
+msgstr ""
+
+#: ../../../source/reference/templates.rst:47
+msgid ""
+"``autoapi_options``: The value of the :confval:`autoapi_options` "
+"configuration option."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:49
+msgid ""
+"``include_summaries``: The value of the :confval:`autoapi_include_summaries` "
+"configuration option."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:51
+msgid "``obj``: A Python object derived from :class:`PythonObject`."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:52
+msgid ""
+"``own_page_types``: A set of strings that contains the object types that "
+"render on their own page."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:54
+msgid "``sphinx_version``: The contents of :attr:`sphinx.version_info`."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:56
+msgid ""
+"The object in ``obj`` has a number of standard attributes that you can "
+"reliably access."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:61
+msgid ""
+"These classes should not be constructed manually. They can be reliably "
+"accessed through templates and :event:`autoapi-skip-member` only."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject:1
+msgid "A class representing an entity from the parsed source code."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject:3
+msgid "This class turns the dictionaries output by the parser into an object."
+msgstr ""
+
+#: ../../../source/reference/templates.rst:0
+msgid "Parameters"
+msgstr "參數"
+
+#: ../../../docstring of autoapi._objects.PythonObject:5
+msgid "JSON object representing this object"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject:6
+msgid "A template environment for rendering this object"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.children:1
+msgid "The members of this object."
+msgstr "此物件的成員。"
+
+#: ../../../docstring of autoapi._objects.PythonObject.children:3
+msgid "For example, the classes and functions defined in the parent module."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.display:1
+msgid "Whether this object should be displayed in documentation."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.display:3
+msgid ""
+"This attribute depends on the configuration options given "
+"in :confval:`autoapi_options` and the result of :event:`autoapi-skip-member`."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonClass.docstring:1
+#: autoapi._objects.PythonObject.docstring:1
+msgid "The docstring for this object."
+msgstr "此物件的文件字串。"
+
+#: ../../../docstring of autoapi._objects.PythonClass.docstring:3
+#: autoapi._objects.PythonObject.docstring:3
+msgid ""
+"If a docstring did not exist on the object, this will be the empty string."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonClass.docstring:6
+#: autoapi._objects.PythonObject.docstring:6
+msgid ""
+"For classes, this will also depend on "
+"the :confval:`autoapi_python_class_content` option."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.id:1
+msgid "A globally unique identifier for this object."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.id:3
+msgid "This is the same as the fully qualified name of the object."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.imported:1
+msgid "Whether this object was imported from another module."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.include_path:1
+msgid "Return 'absolute' path without regarding OS path separator"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.include_path:3
+msgid ""
+"This is used in ``toctree`` directives, as Sphinx always expects Unix path "
+"separators"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.inherited:1
+msgid "Whether this was inherited from an ancestor of the parent class."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.is_private_member:1
+msgid "Whether this object is private (True) or not (False)."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.is_special_member:1
+msgid "Whether this object is a special member (True) or not (False)."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.is_top_level_object:1
+msgid "Whether this object is at the very top level (True) or not (False)."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.is_top_level_object:3
+msgid "This will be False for subpackages and submodules."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.is_undoc_member:1
+msgid "Whether this object has a docstring (False) or not (True)."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonAttribute.member_order:1
+#: autoapi._objects.PythonClass.member_order:1
+#: autoapi._objects.PythonData.member_order:1
+#: autoapi._objects.PythonException.member_order:1
+#: autoapi._objects.PythonFunction.member_order:1
+#: autoapi._objects.PythonMethod.member_order:1
+#: autoapi._objects.PythonObject.member_order:1
+#: autoapi._objects.PythonProperty.member_order:1
+msgid "The ordering of objects when doing \"groupwise\" sorting."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.name:1
+msgid "The name of the object, as named in the parsed source code."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.name:3
+msgid "This name will have no periods in it."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.output_dir:1
+msgid "The directory to render this object."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.output_filename:1
+msgid "The name of the file to render into, without a file suffix."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.qual_name:1
+msgid "The qualified name for this object."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.rendered:1
+msgid "Shortcut to render an object in templates."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.short_name:1
+msgid "Shorten name property"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.summary:1
+msgid "The summary line of the docstring."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonObject.summary:3
+msgid ""
+"The summary line is the first non-empty line, as-per :pep:`257`. This will "
+"be the empty string if the object does not have a docstring."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonClass:1
+#: autoapi._objects.PythonData:1 autoapi._objects.PythonFunction:1
+#: autoapi._objects.PythonProperty:1 autoapi._objects.TopLevelPythonObject:1
+msgid "Bases: :class:`PythonObject`"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction:1
+msgid "The representation of a function."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonClass.args:1
+#: autoapi._objects.PythonFunction.args:1
+msgid "The arguments to this object, formatted as a string."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.overloads:1
+msgid "The overloaded signatures of this function."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.overloads:3
+msgid "Each tuple is a tuple of ``(args, return_annotation)``"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.properties:1
+msgid "The properties that describe what type of function this is."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.properties:3
+msgid "Can be only be: async."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.return_annotation:1
+msgid "The type annotation for the return type of this function."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonData.annotation:3
+#: autoapi._objects.PythonFunction.return_annotation:3
+msgid ""
+"This will be ``None`` if an annotation or annotation comment was not given."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonFunction.type_params:1
+msgid "The :pep:`695` type parameters of this object, formatted as a string."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonMethod:1
+msgid "Bases: :class:`PythonFunction`"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonMethod:1
+msgid "The representation of a method."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonMethod.properties:1
+msgid "The properties that describe what type of method this is."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonMethod.properties:3
+msgid ""
+"Can be any of: abstractmethod, async, classmethod, property, staticmethod."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonProperty:1
+msgid "The representation of a property on a class."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonProperty.annotation:1
+msgid "The type annotation of this property."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonProperty.properties:1
+msgid "The properties that describe what type of property this is."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonProperty.properties:3
+msgid "Can be any of: abstractmethod, classmethod."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonData:1
+msgid "Global, module level data."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonData.annotation:1
+msgid "The type annotation of this attribute."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonData.value:1
+msgid "The value of this attribute."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonData.value:3
+msgid "This will be ``None`` if the value is not constant."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonAttribute:1
+msgid "Bases: :class:`PythonData`"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonAttribute:1
+msgid "An object/class level attribute."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject:1
+msgid "A common base class for modules and packages."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.all:1
+msgid "The contents of ``__all__`` if assigned to."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.all:3
+msgid ""
+"Only constants are included. This will be ``None`` if no ``__all__`` was set."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.all:0
+#: autoapi._objects.TopLevelPythonObject.classes:0
+#: autoapi._objects.TopLevelPythonObject.functions:0
+msgid "type"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.all:6
+msgid "list(str) or None"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.classes:1
+msgid "All of the member classes."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.classes:3
+msgid "list(PythonClass)"
+msgstr "list(PythonClass)"
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.functions:1
+msgid "All of the member functions."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.functions:3
+msgid "list(PythonFunction)"
+msgstr "list(PythonFunction)"
+
+#: ../../../docstring of autoapi._objects.TopLevelPythonObject.output_dir:1
+#: autoapi._objects.TopLevelPythonObject.output_filename:1
+msgid "The path to the file to render into, without a file suffix."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonModule:1
+#: autoapi._objects.PythonPackage:1
+msgid "Bases: :class:`TopLevelPythonObject`"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonModule:1
+msgid "The representation of a module."
+msgstr "模組的表示法。"
+
+#: ../../../docstring of autoapi._objects.PythonPackage:1
+msgid "The representation of a package."
+msgstr "軟體包的表示法。"
+
+#: ../../../docstring of autoapi._objects.PythonClass:1
+msgid "The representation of a class."
+msgstr "類別的表示法。"
+
+#: ../../../docstring of autoapi._objects.PythonClass.bases:1
+msgid "The fully qualified names of all base classes."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonClass.type_params:1
+msgid "The :pep:`695` type parameters of this class, formatted as a string."
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonException:1
+msgid "Bases: :class:`PythonClass`"
+msgstr ""
+
+#: ../../../docstring of autoapi._objects.PythonException:1
+msgid "The representation of an exception class."
+msgstr ""
