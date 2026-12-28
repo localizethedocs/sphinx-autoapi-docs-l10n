@@ -1,0 +1,649 @@
+<!doctype html>
+<html class="no-js" lang="en-US" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Directives" href="directives.html"><link rel="prev" title="Reference Guide" href="index.html">
+        <link rel="canonical" href="https://projects.localizethedocs.org/sphinx-autoapi-docs-l10n/reference/config.html">
+
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
+        <title>Configuration Options - Sphinx AutoAPI 3.9.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/overrides.css?v=9435d2f3" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript" src="../ltd-provenance.js"></script>
+<script type="text/javascript" src="../ltd-current.js"></script>
+<script type="text/javascript" src="../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Sphinx AutoAPI 3.9.0 documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Sphinx AutoAPI 3.9.0 documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../tutorials.html">Tutorials</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to.html">How-to Guides</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Reference Guide</a><input aria-label="Toggle navigation of Reference Guide" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Configuration Options</a></li>
+<li class="toctree-l2"><a class="reference internal" href="directives.html">Directives</a></li>
+<li class="toctree-l2"><a class="reference internal" href="templates.html">Templates</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../maintenance/index.html">Contributor’s Guides</a><input aria-label="Toggle navigation of Contributor’s Guides" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../maintenance/design.html">Design Reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintenance/release-process.html">Release Process</a></li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/reference/config.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="configuration-options">
+<h1>Configuration Options<a class="headerlink" href="#configuration-options" title="Link to this heading">¶</a></h1>
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_dirs">
+<span class="sig-name descname"><span class="pre">autoapi_dirs</span></span><a class="headerlink" href="#confval-autoapi_dirs" title="Link to this definition">¶</a></dt>
+<dd><p><strong>Required</strong></p>
+<p>Paths (relative or absolute) to the source code that you wish to generate your API documentation from.
+The paths are searched recursively for files matching <a class="reference internal" href="#confval-autoapi_file_patterns"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_file_patterns</span></code></a>.
+Relative paths should be relative to the source directory of your documentation.</p>
+<p>For Python, if a package directory is specified,
+the package directory itself will be included in the relative path of the children.
+If an ordinary directory is specified,
+that directory will not be included in the relative path.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_template_dir">
+<span class="sig-name descname"><span class="pre">autoapi_template_dir</span></span><a class="headerlink" href="#confval-autoapi_template_dir" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">''</span></code></p>
+<p>A directory that has user-defined templates to override our default templates.
+The path can either be absolute,
+or relative to the source directory of your documentation files.
+An path relative to where <cite>sphinx-build</cite> is run
+is allowed for backwards compatibility only
+and will be removed in a future version.</p>
+<p>You can view the default templates in the
+<a class="reference external" href="https://github.com/readthedocs/sphinx-autoapi/tree/master/autoapi/templates">autoapi/templates</a>
+directory of the package.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_file_patterns">
+<span class="sig-name descname"><span class="pre">autoapi_file_patterns</span></span><a class="headerlink" href="#confval-autoapi_file_patterns" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">['*.py',</span> <span class="pre">'*.pyi']</span></code></p>
+<p>A list containing the file patterns to look for when generating documentation.
+Patterns should be listed in order of preference.
+For example,
+if <code class="docutils literal notranslate"><span class="pre">autoapi_file_patterns</span></code> is set to the default value
+and a <cite>.py</cite> file and a <cite>.pyi</cite> file are found,
+then the <cite>.py</cite> will be read.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_generate_api_docs">
+<span class="sig-name descname"><span class="pre">autoapi_generate_api_docs</span></span><a class="headerlink" href="#confval-autoapi_generate_api_docs" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+<p>Whether to generate API documentation.
+If this is <code class="docutils literal notranslate"><span class="pre">False</span></code>, documentation should be generated though the
+<a class="reference internal" href="directives.html"><span class="doc">Directives</span></a>.</p>
+</dd></dl>
+
+<section id="customisation-options">
+<h2>Customisation Options<a class="headerlink" href="#customisation-options" title="Link to this heading">¶</a></h2>
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_options">
+<span class="sig-name descname"><span class="pre">autoapi_options</span></span><a class="headerlink" href="#confval-autoapi_options" title="Link to this definition">¶</a></dt>
+<dd><p>Default: [
+<code class="docutils literal notranslate"><span class="pre">'members'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'undoc-members'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'private-members'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'show-inheritance'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'show-module-summary'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'special-members'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'imported-members'</span></code>,
+]</p>
+<p>Options for display of the generated documentation.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">members</span></code>: Display children of an object</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inherited-members</span></code>: Display children of an object
+that have been inherited from a base class.
+Members from standard library base classes are not included,
+unless the base class is abstract.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">undoc-members</span></code>: Display objects that have no docstring</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">private-members</span></code>: Display private objects (eg. <code class="docutils literal notranslate"><span class="pre">_foo</span></code> in Python)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">special-members</span></code>: Display special objects (eg. <code class="docutils literal notranslate"><span class="pre">__foo__</span></code> in Python)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">show-inheritance</span></code>: Display a list of base classes below the class signature.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">show-inheritance-diagram</span></code>: Display an inheritance diagram in
+generated class documentation.
+It makes use of the <a class="reference external" href="https://www.sphinx-doc.org/en/master/usage/extensions/inheritance.html#module-sphinx.ext.inheritance_diagram" title="(in Sphinx v9.3.0)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">sphinx.ext.inheritance_diagram</span></code></a> extension,
+and requires <a class="reference external" href="https://graphviz.org/">Graphviz</a> to be installed.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">show-module-summary</span></code>: Whether to include autosummary directives
+in generated module documentation.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">imported-members</span></code>: For objects imported into a package,
+display objects imported from the same top level package or module.
+This option does not effect objects imported into a module.</p></li>
+</ul>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_ignore">
+<span class="sig-name descname"><span class="pre">autoapi_ignore</span></span><a class="headerlink" href="#confval-autoapi_ignore" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">['*migrations*']</span></code></p>
+<p>A list of patterns to ignore when finding directories and files to document.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_follow_symlinks">
+<span class="sig-name descname"><span class="pre">autoapi_follow_symlinks</span></span><a class="headerlink" href="#confval-autoapi_follow_symlinks" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>If <cite>True</cite>, then follow symlinks when walking <code class="docutils literal notranslate"><span class="pre">autoapi_dirs</span></code> to generate the API
+documentation. If <cite>False</cite>, then do not follow symlinks when when walking
+<code class="docutils literal notranslate"><span class="pre">autoapi_dirs</span></code> to generate the API documentation.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_root">
+<span class="sig-name descname"><span class="pre">autoapi_root</span></span><a class="headerlink" href="#confval-autoapi_root" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">autoapi</span></code></p>
+<p>Path to output the generated AutoAPI files into,
+including the generated index page.
+This path must be relative to the source directory of your documentation files.
+This can be used to place the generated documentation
+anywhere in your documentation hierarchy.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_add_toctree_entry">
+<span class="sig-name descname"><span class="pre">autoapi_add_toctree_entry</span></span><a class="headerlink" href="#confval-autoapi_add_toctree_entry" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+<p>Whether to insert the generated documentation into the TOC tree.
+If this is <code class="docutils literal notranslate"><span class="pre">False</span></code>, the default AutoAPI index page is not generated
+and you will need to include the generated documentation
+in a TOC tree entry yourself.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_python_class_content">
+<span class="sig-name descname"><span class="pre">autoapi_python_class_content</span></span><a class="headerlink" href="#confval-autoapi_python_class_content" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">class</span></code></p>
+<p>Which docstring to insert into the content of a class.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">class</span></code>: Use only the class docstring.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">both</span></code>: Use the concatenation of the class docstring and the
+<code class="docutils literal notranslate"><span class="pre">__init__</span></code> docstring.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">init</span></code>: Use only the <code class="docutils literal notranslate"><span class="pre">__init__</span></code> docstring.</p></li>
+</ul>
+<p>If the class does not have an <code class="docutils literal notranslate"><span class="pre">__init__</span></code> or the <code class="docutils literal notranslate"><span class="pre">__init__</span></code>
+docstring is empty and the class defines a <code class="docutils literal notranslate"><span class="pre">__new__</span></code> with a docstring,
+the <code class="docutils literal notranslate"><span class="pre">__new__</span></code> docstring is used instead of the <code class="docutils literal notranslate"><span class="pre">__init__</span></code> docstring.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_member_order">
+<span class="sig-name descname"><span class="pre">autoapi_member_order</span></span><a class="headerlink" href="#confval-autoapi_member_order" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">bysource</span></code></p>
+<p>The order to document members. This option can have the following values:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">alphabetical</span></code>: Order members by their name, case sensitively.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">bysource</span></code>: Order members by the order that they were defined in the source code.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">groupwise</span></code>: Order members by their type then alphabetically,
+ordering the types as follows:</p>
+<ul>
+<li><p>Submodules and subpackages</p></li>
+<li><p>Attributes</p></li>
+<li><p>Exceptions</p></li>
+<li><p>Classes</p></li>
+<li><p>Functions</p></li>
+<li><p>Methods</p></li>
+</ul>
+</li>
+</ul>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_python_use_implicit_namespaces">
+<span class="sig-name descname"><span class="pre">autoapi_python_use_implicit_namespaces</span></span><a class="headerlink" href="#confval-autoapi_python_use_implicit_namespaces" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>This changes the package detection behaviour to be compatible with <span class="target" id="index-0"></span><a class="pep reference external" href="https://peps.python.org/pep-0420/"><strong>PEP 420</strong></a>,
+but directories in <a class="reference internal" href="#confval-autoapi_dirs"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_dirs</span></code></a>
+are no longer searched recursively for packages.
+Instead, when this is <code class="docutils literal notranslate"><span class="pre">True</span></code>,
+<a class="reference internal" href="#confval-autoapi_dirs"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_dirs</span></code></a> should point directly to
+the directories of implicit namespaces
+and the directories of packages.</p>
+<p>If searching is still required,
+this should be done manually in the <code class="docutils literal notranslate"><span class="pre">conf.py</span></code>.</p>
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_prepare_jinja_env">
+<span class="sig-name descname"><span class="pre">autoapi_prepare_jinja_env</span></span><a class="headerlink" href="#confval-autoapi_prepare_jinja_env" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">None</span></code></p>
+<p>A callback that is called shortly after the Jinja environment is created.
+The callback is passed the Jinja environment for editing before template rendering begins.</p>
+<p>The callback should have the following signature:</p>
+<dl class="py function">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">prepare_jinja_env</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jinja_env</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://jinja.palletsprojects.com/en/stable/api/#jinja2.Environment" title="(in Jinja v3.1.x)"><span class="pre">jinja2.Environment</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_own_page_level">
+<span class="sig-name descname"><span class="pre">autoapi_own_page_level</span></span><a class="headerlink" href="#confval-autoapi_own_page_level" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">'module'</span></code></p>
+<p>This configuration value specifies the level at which objects are rendered on
+a single page. Valid levels, in descending order of hierarchy, are as
+follows:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">module</span></code>: Packages, modules, subpackages, and submodules.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">class</span></code>: Classes, exceptions, and all object types mentioned above.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">function</span></code>: Functions, and all object types mentioned above.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">method</span></code>: Methods, and all object types mentioned above.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">attribute</span></code>: Class and module level attributes, properties,
+and all object types mentioned above.</p></li>
+</ul>
+</dd></dl>
+
+<section id="events">
+<h3>Events<a class="headerlink" href="#events" title="Link to this heading">¶</a></h3>
+<p>The following events allow you to control the behaviour of AutoAPI.</p>
+<dl class="std event">
+<dt class="sig sig-object std" id="event-autoapi-skip-member">
+<span class="sig-name descname"><span class="pre">autoapi-skip-member</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="pre">app</span></em>, <em class="sig-param"><span class="pre">what</span></em>, <em class="sig-param"><span class="pre">name</span></em>, <em class="sig-param"><span class="pre">obj</span></em>, <em class="sig-param"><span class="pre">skip</span></em>, <em class="sig-param"><span class="pre">options</span></em><span class="sig-paren">)</span><a class="headerlink" href="#event-autoapi-skip-member" title="Link to this definition">¶</a></dt>
+<dd><p>Emitted when a template has to decide whether a member should be included
+in the documentation.
+Usually the member is skipped if a handler returns <code class="docutils literal notranslate"><span class="pre">True</span></code>,
+and included otherwise.
+Handlers should return <code class="docutils literal notranslate"><span class="pre">None</span></code> to fall back to the default skipping
+behaviour of AutoAPI or another attached handler.</p>
+<div class="literal-block-wrapper docutils container" id="id1">
+<div class="code-block-caption"><span class="caption-text">Example conf.py</span><a class="headerlink" href="#id1" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">skip_util_classes</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">what</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">obj</span><span class="p">,</span> <span class="n">skip</span><span class="p">,</span> <span class="n">options</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">what</span> <span class="o">==</span> <span class="s2">"class"</span> <span class="ow">and</span> <span class="s2">"util"</span> <span class="ow">in</span> <span class="n">name</span><span class="p">:</span>
+       <span class="n">skip</span> <span class="o">=</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="n">skip</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">setup</span><span class="p">(</span><span class="n">sphinx</span><span class="p">):</span>
+   <span class="n">sphinx</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="s2">"autoapi-skip-member"</span><span class="p">,</span> <span class="n">skip_util_classes</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>app</strong> – The Sphinx application object.</p></li>
+<li><p><strong>what</strong> (<em>str</em>) – The type of the object which the docstring belongs to.
+This can be one of:
+<code class="docutils literal notranslate"><span class="pre">&quot;attribute&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;class&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;data&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;exception&quot;</span></code>,
+<code class="docutils literal notranslate"><span class="pre">&quot;function&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;method&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;module&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;package&quot;</span></code>.</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – The fully qualified name of the object.</p></li>
+<li><p><strong>obj</strong> (<em>autoapi._objects.PythonObject</em>) – The object itself.</p></li>
+<li><p><strong>skip</strong> (<em>bool</em>) – Whether AutoAPI will skip this member if the handler
+does not override the decision.</p></li>
+<li><p><strong>options</strong> – The options given to the directive.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</section>
+</section>
+<section id="advanced-options">
+<h2>Advanced Options<a class="headerlink" href="#advanced-options" title="Link to this heading">¶</a></h2>
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-autoapi_keep_files">
+<span class="sig-name descname"><span class="pre">autoapi_keep_files</span></span><a class="headerlink" href="#confval-autoapi_keep_files" title="Link to this definition">¶</a></dt>
+<dd><p>Default: <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+<p>Keep the AutoAPI generated files on the filesystem after the run.
+Useful for debugging or transitioning to manual documentation.</p>
+<p>Keeping files will also allow AutoAPI to use incremental builds.
+If the content of the source files has not changed since the previous build,
+AutoAPI will skip parsing the source code and regenerating the API documentation.</p>
+</dd></dl>
+
+</section>
+<section id="suppressing-warnings">
+<h2>Suppressing Warnings<a class="headerlink" href="#suppressing-warnings" title="Link to this heading">¶</a></h2>
+<dl class="std confval">
+<dt class="sig sig-object std" id="confval-suppress_warnings">
+<span class="sig-name descname"><span class="pre">suppress_warnings</span></span><a class="headerlink" href="#confval-suppress_warnings" title="Link to this definition">¶</a></dt>
+<dd><p>This is a sphinx builtin option that enables the granular filtering of AutoAPI
+generated warnings.</p>
+<p>Items in the <code class="docutils literal notranslate"><span class="pre">suppress_warnings</span></code> list are of the format <code class="docutils literal notranslate"><span class="pre">&quot;type.subtype&quot;</span></code> where
+<code class="docutils literal notranslate"><span class="pre">&quot;.subtype&quot;</span></code> can be left out to cover all subtypes. To suppress all AutoAPI
+warnings add the type <code class="docutils literal notranslate"><span class="pre">&quot;autoapi&quot;</span></code> to the list:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">suppress_warnings</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"autoapi"</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>If narrower suppression is wanted, the available subtypes for AutoAPI are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">import</span></code>:
+Emitted if an autodoc-style directive cannot find the specified object.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">python_import_resolution</span></code>:
+Emitted if resolving references to objects in an imported module failed.
+Potential reasons include cyclical imports and missing (parent) modules.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">not_readable</span></code>:
+Emitted if processing (opening, parsing, …) an input file failed.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">toc_reference</span></code>:
+Emitted if a reference to an entry in a table of content cannot be resolved.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">nothing_rendered</span></code>:
+Emitted if nothing was found to be documented.
+Potential reasons include no files being found in <a class="reference internal" href="#confval-autoapi_dirs"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_dirs</span></code></a>
+that match <a class="reference internal" href="#confval-autoapi_file_patterns"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_file_patterns</span></code></a>,
+or all discovered modules and objects being excluded from rendering due to
+<a class="reference internal" href="#confval-autoapi_options"><code class="xref std std-confval docutils literal notranslate"><span class="pre">autoapi_options</span></code></a> or <a class="reference internal" href="../how_to.html#customise-documented-api"><span class="std std-ref">other rendering exclusions</span></a>.</p></li>
+</ul>
+<p>So if all AutoAPI warnings concerning unreadable sources and failing Python imports should be
+filtered, but all other warnings should not, the option would be</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">suppress_warnings</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"autoapi.python_import_resolution"</span><span class="p">,</span> <span class="s2">"autoapi.not_readable"</span><span class="p">]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="directives.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Directives</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="index.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Reference Guide</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2023, Read the Docs
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            <div class="icons">
+              <a class="muted-link " href="https://github.com/readthedocs/sphinx-autoapi" aria-label="GitHub">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+                </svg>
+            </a>
+              
+            </div>
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Configuration Options</a><ul>
+<li><a class="reference internal" href="#customisation-options">Customisation Options</a><ul>
+<li><a class="reference internal" href="#events">Events</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#advanced-options">Advanced Options</a></li>
+<li><a class="reference internal" href="#suppressing-warnings">Suppressing Warnings</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=c2b6b798"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>
