@@ -1,0 +1,186 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Read the Docs
+# This file is distributed under the same license as the Sphinx AutoAPI package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sphinx AutoAPI 3.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 17:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../source/tutorials.rst:2
+msgid "Tutorials"
+msgstr "教學課程"
+
+#: ../../../source/tutorials.rst:4
+msgid ""
+"These tutorials will guide you through how to start using AutoAPI. They will "
+"assume that you already have a basic Sphinx project set up. If you are not "
+"sure how to do this, you can follow the :doc:`sphinx:usage/quickstart` guide "
+"in the Sphinx documentation."
+msgstr ""
+
+#: ../../../source/tutorials.rst:11
+msgid "Setting up Automatic API Documentation Generation"
+msgstr ""
+
+#: ../../../source/tutorials.rst:13
+msgid ""
+"The recommended way of installing AutoAPI is through a `virtualenv <https://"
+"virtualenv.pypa.io/>`_. Once you have a virtualenv set up, you can install "
+"AutoAPI with the command:"
+msgstr ""
+
+#: ../../../source/tutorials.rst:16
+msgid "pip install sphinx-autoapi"
+msgstr "pip install sphinx-autoapi"
+
+#: ../../../source/tutorials.rst:36
+msgid ""
+"To enable the extension, we need to add it to the list of extensions in "
+"Sphinx's ``conf.py`` file::"
+msgstr ""
+
+#: ../../../source/tutorials.rst:39
+msgid "extensions = ['autoapi.extension']"
+msgstr "extensions = ['autoapi.extension']"
+
+#: ../../../source/tutorials.rst:41
+msgid ""
+"There is only one required configuration option that we need to "
+"set. :confval:`autoapi_dirs` tells AutoAPI which directories contain the "
+"source code to document. These can either be absolute, or relative to the "
+"source directory of your documentation files. For example, say we have a "
+"package and we have used ``sphinx-quickstart`` to create a Sphinx project in "
+"a ``docs/`` folder. The directory structure might look like this:"
+msgstr ""
+
+#: ../../../source/tutorials.rst:50
+msgid ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── mypackage\n"
+"│   ├── _client.py\n"
+"│   ├── __init__.py\n"
+"│   └── _server.py\n"
+"└── README.md"
+msgstr ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── mypackage\n"
+"│   ├── _client.py\n"
+"│   ├── __init__.py\n"
+"│   └── _server.py\n"
+"└── README.md"
+
+#: ../../../source/tutorials.rst:67
+msgid ""
+"``sphinx-quickstart`` sets up the ``sphinx-build`` to run from inside the "
+"``docs/`` directory, and the source code is one level up. So the value of "
+"our :confval:`autoapi_dirs` option would be::"
+msgstr ""
+
+#: ../../../source/tutorials.rst:71
+msgid "autoapi_dirs = ['../mypackage']"
+msgstr "autoapi_dirs = ['../mypackage']"
+
+#: ../../../source/tutorials.rst:73
+msgid ""
+"If you are documenting many packages, you can point AutoAPI to the directory "
+"that contains those packages. For example if our source code was inside a "
+"``src/`` directory:"
+msgstr ""
+
+#: ../../../source/tutorials.rst:77
+msgid ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── README.md\n"
+"└── src\n"
+"    └── mypackage\n"
+"        ├── _client.py\n"
+"        ├── __init__.py\n"
+"        └── _server.py"
+msgstr ""
+"mypackage/\n"
+"├── docs\n"
+"│   ├── _build\n"
+"│   ├── conf.py\n"
+"│   ├── index.rst\n"
+"│   ├── make.bat\n"
+"│   ├── Makefile\n"
+"│   ├── _static\n"
+"│   └── _templates\n"
+"├── README.md\n"
+"└── src\n"
+"    └── mypackage\n"
+"        ├── _client.py\n"
+"        ├── __init__.py\n"
+"        └── _server.py"
+
+#: ../../../source/tutorials.rst:95
+msgid "We can configure :confval:`autoapi_dirs` to be::"
+msgstr ""
+
+#: ../../../source/tutorials.rst:97
+msgid "autoapi_dirs = ['../src']"
+msgstr "autoapi_dirs = ['../src']"
+
+#: ../../../source/tutorials.rst:99
+msgid ""
+"Now that everything is configured, AutoAPI will generate documentation when "
+"you run Sphinx!"
+msgstr ""
+
+#: ../../../source/tutorials.rst:102
+msgid ""
+"cd docs/\n"
+"sphinx-build -b html . _build"
+msgstr ""
+"cd docs/\n"
+"sphinx-build -b html . _build"
+
+#: ../../../source/tutorials.rst:107
+msgid ""
+"With the documentation successfully built you should now be able to open the "
+"``_build/index.html`` file in a web browser. The page will have a table of "
+"contents with a link to API reference documentation that has been generated "
+"by AutoAPI."
+msgstr ""
+
+#: ../../../source/tutorials.rst:112
+msgid ""
+"Next, you might want to :ref:`customise what gets documented <customise-"
+"documented-api>` or :ref:`customise or remove the API reference index page "
+"<customise-index-page>`."
+msgstr ""
